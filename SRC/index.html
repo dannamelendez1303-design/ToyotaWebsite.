@@ -1,0 +1,2013 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelos Toyota Colombia 1995-2026 | Especificaciones y Precios</title>
+    <meta name="description" content="Catálogo completo de modelos Toyota en Colombia: Land Cruiser, Hilux, Tacoma, Tundra, Fortuner y más. Especificaciones, precios y testimonios.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Variables de colores y estilos base */
+        :root {
+            --rojo-toyota: #e60000;
+            --rojo-oscuro: #b30000;
+            --blanco: #ffffff;
+            --blanco-perla: #f8f8f8;
+            --negro: #000000;
+            --gris-claro: #f5f5f5;
+            --gris-medio: #cccccc;
+            --gris-oscuro: #333333;
+            --azul-oscuro: #003366;
+            --verde-oscuro: #006400;
+            --sombra: 0 5px 15px rgba(0, 0, 0, 0.1);
+            --transicion: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Dancing Script, Dancing-script;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--blanco);
+            color: var(--negro);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        section {
+            padding: 5rem 0;
+        }
+
+        h1, h2, h3, h4 {
+            margin-bottom: 1rem;
+            color: var(--negro);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--rojo-toyota);
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--rojo-toyota);
+            color: var(--blanco);
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: var(--transicion);
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: var(--rojo-oscuro);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--rojo-toyota);
+            color: var(--rojo-toyota);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--rojo-toyota);
+            color: var(--blanco);
+        }
+
+        /* Header */
+        header {
+            background-color: var(--negro);
+            color: var(--blanco);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--blanco);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span {
+            color: var(--rojo-toyota);
+        }
+
+        .logo img {
+            height: 40px;
+            margin-right: 10px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+
+        nav ul li a {
+            color: var(--blanco);
+            text-decoration: none;
+            font-weight: bold;
+            transition: var(--transicion);
+            position: relative;
+        }
+
+        nav ul li a:hover {
+            color: var(--rojo-toyota);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--rojo-toyota);
+            transition: var(--transicion);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--blanco);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1621135802920-133df287f89c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--blanco);
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            animation: slideInDown 1s ease-out;
+        }
+
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: slideInUp 1s ease-out;
+        }
+
+        /* Filtros */
+        .filters {
+            background-color: var(--gris-claro);
+            padding: 2rem 0;
+            border-bottom: 1px solid var(--gris-medio);
+        }
+
+        .filter-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+            min-width: 200px;
+        }
+
+        .filter-group label {
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+            color: var(--gris-oscuro);
+        }
+
+        .filter-group select {
+            padding: 0.7rem;
+            border: 1px solid var(--gris-medio);
+            border-radius: 5px;
+            background-color: var(--blanco);
+        }
+
+        /* Grid de vehículos */
+        .vehicles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .vehicle-card {
+            background-color: var(--blanco);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--sombra);
+            transition: var(--transicion);
+            opacity: 0;
+            animation: fadeInUp 0.8s forwards;
+        }
+
+        .vehicle-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .vehicle-image {
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .vehicle-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .vehicle-card:hover .vehicle-image img {
+            transform: scale(1.1);
+        }
+
+        .vehicle-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: var(--rojo-toyota);
+            color: var(--blanco);
+            padding: 0.3rem 0.7rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .vehicle-info {
+            padding: 1.5rem;
+        }
+
+        .vehicle-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--negro);
+        }
+
+        .vehicle-model {
+            color: var(--rojo-toyota);
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .vehicle-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--negro);
+            margin-bottom: 1rem;
+        }
+
+        .vehicle-specs {
+            list-style: none;
+            margin-bottom: 1.5rem;
+        }
+
+        .vehicle-specs li {
+            margin-bottom: 0.3rem;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .vehicle-specs li span:first-child {
+            font-weight: bold;
+        }
+
+        .color-options {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .color-option {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            border: 1px solid var(--gris-medio);
+            cursor: pointer;
+            transition: var(--transicion);
+        }
+
+        .color-option:hover {
+            transform: scale(1.2);
+        }
+
+        /* Comparador */
+        .comparison-section {
+            background-color: var(--gris-claro);
+        }
+
+        .comparison-table {
+            overflow-x: auto;
+            margin-top: 2rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--blanco);
+            box-shadow: var(--sombra);
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--gris-medio);
+        }
+
+        th {
+            background-color: var(--rojo-toyota);
+            color: var(--blanco);
+        }
+
+        tr:hover {
+            background-color: var(--gris-claro);
+        }
+
+        /* Testimonios */
+        .testimonials-section {
+            background-color: var(--blanco);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background-color: var(--blanco);
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: var(--sombra);
+            transition: var(--transicion);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--gris-medio);
+            margin-right: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--gris-oscuro);
+        }
+
+        .testimonial-rating {
+            color: gold;
+            margin-bottom: 0.5rem;
+        }
+
+        /* FAQ */
+        .faq-section {
+            background-color: var(--gris-claro);
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 1rem;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: var(--sombra);
+        }
+
+        .faq-question {
+            background-color: var(--blanco);
+            padding: 1rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        .faq-answer {
+            background-color: var(--blanco);
+            padding: 0 1rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 1rem;
+            max-height: 500px;
+        }
+
+        /* Blog */
+        .blog-section {
+            background-color: var(--blanco);
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .blog-card {
+            background-color: var(--blanco);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--sombra);
+            transition: var(--transicion);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .blog-image {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .blog-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .blog-card:hover .blog-image img {
+            transform: scale(1.1);
+        }
+
+        .blog-content {
+            padding: 1.5rem;
+        }
+
+        .blog-date {
+            color: var(--rojo-toyota);
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Contacto */
+        .contact-section {
+            background-color: var(--gris-claro);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .contact-icon {
+            background-color: var(--rojo-toyota);
+            color: var(--blanco);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .contact-form {
+            background-color: var(--blanco);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: var(--sombra);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid var(--gris-medio);
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--negro);
+            color: var(--blanco);
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links h3 {
+            color: var(--blanco);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-links ul li a {
+            color: var(--gris-medio);
+            text-decoration: none;
+            transition: var(--transicion);
+        }
+
+        .footer-links ul li a:hover {
+            color: var(--rojo-toyota);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: var(--gris-oscuro);
+            color: var(--blanco);
+            border-radius: 50%;
+            text-decoration: none;
+            transition: var(--transicion);
+        }
+
+        .social-links a:hover {
+            background-color: var(--rojo-toyota);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid var(--gris-oscuro);
+            color: var(--gris-medio);
+            font-size: 0.9rem;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 0.3s;
+        }
+
+        .modal-content {
+            background-color: var(--blanco);
+            width: 90%;
+            max-width: 800px;
+            border-radius: 10px;
+            overflow: hidden;
+            animation: slideUp 0.5s;
+            position: relative;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 1.5rem;
+            color: var(--blanco);
+            background-color: rgba(0, 0, 0, 0.5);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            z-index: 10;
+        }
+
+        .modal-image {
+            height: 300px;
+            overflow: hidden;
+        }
+
+        .modal-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .modal-info {
+            padding: 2rem;
+        }
+
+        .modal-info h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            text-align: left;
+        }
+
+        .modal-info h2::after {
+            display: none;
+        }
+
+        .modal-price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--rojo-toyota);
+            margin-bottom: 1.5rem;
+        }
+
+        .modal-specs {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .spec-group h3 {
+            margin-bottom: 0.5rem;
+            color: var(--gris-oscuro);
+        }
+
+        .spec-group ul {
+            list-style: none;
+        }
+
+        .spec-group ul li {
+            margin-bottom: 0.3rem;
+            padding-left: 1rem;
+            position: relative;
+        }
+
+        .spec-group ul li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--rojo-toyota);
+        }
+
+        /* Animaciones */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                margin-top: 1rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav ul li {
+                margin: 0.5rem;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+                position: absolute;
+                top: 15px;
+                right: 15px;
+            }
+
+            nav {
+                display: none;
+                width: 100%;
+                margin-top: 1rem;
+            }
+
+            nav.active {
+                display: block;
+            }
+
+            nav ul {
+                flex-direction: column;
+            }
+
+            nav ul li {
+                margin: 0.5rem 0;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .filter-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .filter-group {
+                width: 100%;
+                max-width: 300px;
+            }
+
+            .vehicles-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .modal-content {
+                width: 95%;
+            }
+
+            .modal-specs {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 576px) {
+            section {
+                padding: 3rem 0;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-content p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">
+                    <span>Toyota</span> Colombia
+                </a>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#modelos">Modelos</a></li>
+                        <li><a href="#comparador">Comparador</a></li>
+                        <li><a href="#testimonios">Testimonios</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Descubre la Gama Toyota 1995-2026</h1>
+                <p>Explora nuestros modelos más emblemáticos, desde clásicos atemporales hasta las últimas innovaciones tecnológicas. Encuentra el Toyota perfecto para tus necesidades.</p>
+                <a href="#modelos" class="btn">Ver Modelos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filtros -->
+    <section class="filters">
+        <div class="container">
+            <div class="filter-container">
+                <div class="filter-group">
+                    <label for="model-filter">Modelo</label>
+                    <select id="model-filter">
+                        <option value="todos">Todos los modelos</option>
+                        <option value="land-cruiser">Land Cruiser</option>
+                        <option value="22r">22R</option>
+                        <option value="prado">Prado</option>
+                        <option value="hilux">Hilux</option>
+                        <option value="vigo">Vigo</option>
+                        <option value="tacoma">Tacoma</option>
+                        <option value="tundra">Tundra</option>
+                        <option value="sequoia">Sequoia</option>
+                        <option value="fortuner">Fortuner</option>
+                        <option value="4runner">4Runner</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="year-filter">Año</label>
+                    <select id="year-filter">
+                        <option value="todos">Todos los años</option>
+                        <option value="1995-2000">1995-2000</option>
+                        <option value="2001-2005">2001-2005</option>
+                        <option value="2006-2010">2006-2010</option>
+                        <option value="2011-2015">2011-2015</option>
+                        <option value="2016-2020">2016-2020</option>
+                        <option value="2021-2026">2021-2026</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="price-filter">Precio</label>
+                    <select id="price-filter">
+                        <option value="todos">Todos los precios</option>
+                        <option value="0-50000000">Hasta $50.000.000</option>
+                        <option value="50000000-100000000">$50M - $100M</option>
+                        <option value="100000000-200000000">$100M - $200M</option>
+                        <option value="200000000-300000000">$200M - $300M</option>
+                        <option value="300000000+">Más de $300M</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="fuel-filter">Combustible</label>
+                    <select id="fuel-filter">
+                        <option value="todos">Todos los tipos</option>
+                        <option value="gasolina">Gasolina</option>
+                        <option value="diesel">Diésel</option>
+                        <option value="hibrido">Híbrido</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grid de vehículos -->
+    <section id="modelos">
+        <div class="container">
+            <h2>Nuestros Modelos Toyota</h2>
+            <div class="vehicles-grid" id="vehicles-container">
+                <!-- Los vehículos se cargarán aquí dinámicamente con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparador -->
+    <section class="comparison-section" id="comparador">
+        <div class="container">
+            <h2>Comparador de Modelos</h2>
+            <p>Selecciona hasta 3 modelos para comparar sus especificaciones técnicas y características principales.</p>
+            <div class="comparison-controls">
+                <div class="filter-group">
+                    <label for="compare-select-1">Modelo 1</label>
+                    <select id="compare-select-1">
+                        <option value="">Selecciona un modelo</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="compare-select-2">Modelo 2</label>
+                    <select id="compare-select-2">
+                        <option value="">Selecciona un modelo</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="compare-select-3">Modelo 3</label>
+                    <select id="compare-select-3">
+                        <option value="">Selecciona un modelo</option>
+                    </select>
+                </div>
+                <button id="compare-btn" class="btn">Comparar</button>
+            </div>
+            <div class="comparison-table" id="comparison-table">
+                <!-- La tabla de comparación se generará aquí -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonials-section" id="testimonios">
+        <div class="container">
+            <h2>Testimonios de Clientes</h2>
+            <div class="testimonials-grid" id="testimonials-container">
+                <!-- Los testimonios se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2>Preguntas Frecuentes</h2>
+            <div class="faq-container" id="faq-container">
+                <!-- Las preguntas frecuentes se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section class="blog-section" id="blog">
+        <div class="container">
+            <h2>Últimas Noticias Toyota</h2>
+            <div class="blog-grid" id="blog-container">
+                <!-- Las entradas del blog se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact-section" id="contacto">
+        <div class="container">
+            <h2>Contacto</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Dirección</h3>
+                            <p>Av. El Dorado #68B-31, Bogotá, Colombia</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+57 1 742 4242</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@toyotacolombia.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h3>Horario de Atención</h3>
+                            <p>Lunes a Viernes: 8:00 AM - 6:00 PM<br>Sábados: 9:00 AM - 2:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="vehicle-interest">Vehículo de interés</label>
+                            <select id="vehicle-interest" name="vehicle-interest">
+                                <option value="">Selecciona un modelo</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <div class="footer-logo">Toyota Colombia</div>
+                    <p>Tu socio confiable en movilidad desde 1995. Ofrecemos la mejor calidad y servicio en vehículos Toyota.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Modelos</h3>
+                    <ul>
+                        <li><a href="#">Land Cruiser</a></li>
+                        <li><a href="#">Hilux</a></li>
+                        <li><a href="#">Tacoma</a></li>
+                        <li><a href="#">Tundra</a></li>
+                        <li><a href="#">Fortuner</a></li>
+                        <li><a href="#">4Runner</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#modelos">Modelos</a></li>
+                        <li><a href="#comparador">Comparador</a></li>
+                        <li><a href="#testimonios">Testimonios</a></li>
+                        <li><a href="#faq">Preguntas Frecuentes</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="#">Ventas</a></li>
+                        <li><a href="#">Financiación</a></li>
+                        <li><a href="#">Mantenimiento</a></li>
+                        <li><a href="#">Repuestos</a></li>
+                        <li><a href="#">Seguros</a></li>
+                        <li><a href="#">Garantía</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Toyota Colombia. Todos los derechos reservados. | Diseñado con pasión por los vehículos Toyota</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal para detalles del vehículo -->
+    <div class="modal" id="vehicle-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-image">
+                <img id="modal-img" src="" alt="">
+            </div>
+            <div class="modal-info">
+                <h2 id="modal-title"></h2>
+                <div class="modal-price" id="modal-price"></div>
+                <div class="modal-specs" id="modal-specs">
+                    <!-- Las especificaciones se cargarán aquí dinámicamente -->
+                </div>
+                <a href="#contacto" class="btn" id="contact-btn">Solicitar Información</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Datos de los vehículos
+        const vehicles = [
+            {
+                id: 1,
+                name: "Toyota Land Cruiser 4.5",
+                model: "Land Cruiser",
+                year: 1995,
+                price: 150000000,
+                engine: "4.5L V8 Turbo Diésel",
+                fuel: "Diésel",
+                transmission: "Automática 6 velocidades",
+                power: "272 HP",
+                torque: "650 Nm",
+                drive: "4x4",
+                seating: "7 pasajeros",
+                consumption: "8.5 km/L (ciudad), 10.2 km/L (carretera)",
+                features: ["Sistema de seguridad Toyota Safety Sense", "Suspensión adaptativa", "Asientos de cuero", "Pantalla táctil 9\"", "Cámara 360°"],
+                colors: ["blanco", "negro", "gris", "gris oscuro", "azul oscuro"],
+                image: "SRC/LandCruiser4.5.jpg",
+                description: "El Land Cruiser 4.5 combina lujo y capacidad off-road excepcional. Con su motor V8 diésel y tecnología avanzada, es ideal para los terrenos más desafiantes."
+            },
+            {
+                id: 2,
+                name: "Toyota 22R",
+                model: "22R",
+                year: 1994,
+                price: 60000000,
+                engine: "2.4L 4 cilindros",
+                fuel: "Gasolina",
+                transmission: "Manual 5 velocidades",
+                power: "116 HP",
+                torque: "190 Nm",
+                drive: "4x2 / 4x4",
+                seating: "5 pasajeros",
+                consumption: "10 km/L (ciudad), 12 km/L (carretera)",
+                features: ["Tracción 4x4 opcional", "Chasis robusto", "Suspensión reforzada", "Cabina simple o doble"],
+                colors: ["blanco", "rojo", "negro", "gris"],
+                image: "SRC/22r.jpg",
+                description: "Un clásico atemporal conocido por su durabilidad y confiabilidad. El Toyota 22R es una leyenda que ha demostrado su valor en los terrenos más exigentes."
+            },
+            {
+                id: 3,
+                name: "Toyota Prado Sumo",
+                model: "Prado",
+                year: 2009,
+                price: 90000000,
+                engine: "3.0L 4 cilindros Turbo Diésel",
+                fuel: "Diésel",
+                transmission: "Automática 4 velocidades",
+                power: "163 HP",
+                torque: "360 Nm",
+                drive: "4x4",
+                seating: "7 pasajeros",
+                consumption: "9.2 km/L (ciudad), 11.5 km/L (carretera)",
+                features: ["Tracción 4x4 permanente", "Bloqueo de diferencial", "Control de tracción", "Aire acondicionado dual"],
+                colors: ["blanco", "negro", "gris", "verde oscuro"],
+                image: "SRC/sumo2009.jpg",
+                description: "Versátil y capaz, ideal para aventuras familiares y off-road. El Prado Sumo ofrece un equilibrio perfecto entre comodidad y capacidad todoterreno."
+            },
+            {
+                id: 4,
+                name: "Toyota Prado TXL",
+                model: "Prado",
+                year: 2023,
+                price: 230000000,
+                engine: "2.8L 4 cilindros Turbo Diésel",
+                fuel: "Diésel",
+                transmission: "Automática 6 velocidades",
+                power: "204 HP",
+                torque: "500 Nm",
+                drive: "4x4",
+                seating: "7 pasajeros",
+                consumption: "10.5 km/L (ciudad), 13.2 km/L (carretera)",
+                features: ["Sistema de infoentretenimiento 8\"", "Asientos de cuero", "Techo panorámico", "Sistema de sonido premium", "Asientos calefaccionados"],
+                colors: ["blanco", "blanco perlado", "negro", "gris oscuro", "azul oscuro"],
+                image: "SRC/prado2023.jpg",
+                description: "Comodidad premium y capacidad off-road en un paquete elegante. El Prado TXL ofrece lujo y rendimiento en cualquier terreno."
+            },
+            {
+                id: 5,
+                name: "Toyota Hilux",
+                model: "Hilux 3.0",
+                year: 2013,
+                price: 120000000,
+                engine: "3.0L 4 cilindros Turbo Diésel",
+                fuel: "Diésel",
+                transmission: "Manual/Automática 6 velocidades",
+                power: "204 HP",
+                torque: "343 Nm",
+                drive: "4x4",
+                seating: "5 pasajeros",
+                consumption: "11.2 km/L (ciudad), 14.5 km/L (carretera)",
+                features: ["Sistema de seguridad Toyota Safety Sense", "Cámara de retroceso", "Control de crucero adaptativo", "Bluetooth", "Apple CarPlay/Android Auto", "D-4D"],
+                colors: ["blanco", "rojo", "negro", "gris", "gris oscuro", "azul oscuro"],
+                image: "SRC/toyota3.0.jpg",
+                description: "La pickup más confiable del mercado, lista para cualquier desafío. La Hilux combina robustez, tecnología y eficiencia en un vehículo versátil."
+           },
+           {
+                id: 6,
+                name: "Toyota Hilux Vigo",
+                model: "Hilux Vigo",
+                year: 2011,
+                price: 120000000,
+                engine: "2.5L 4 cilindros Turbo Diésel",
+                fuel: "Diésel",
+                transmission: "Manual/Automática 6 velocidades",
+                power: "204 HP",
+                torque: "343 Nm",
+                drive: "4x4",
+                seating: "5 pasajeros",
+                consumption: "11.2 km/L (ciudad), 14.5 km/L (carretera)",
+                features: ["Sistema de seguridad Toyota Safety Sense", "Cámara de retroceso", "Control de crucero adaptativo", "Bluetooth", "Apple CarPlay/Android Auto", "D-4D"],
+                colors: ["blanco", "rojo", "negro", "gris", "gris oscuro", "azul oscuro"],
+                image: "SRC/toyotavigo.webp",
+                description: "La pickup más confiable del mercado, lista para cualquier desafío. La Hilux combina robustez, tecnología y eficiencia en un vehículo versátil."
+           },
+           {
+                id: 6,
+                name: "Toyota Tacoma TRD",
+                model: "Tacoma",
+                year: 2024,
+                price: 220000000,
+                engine: "3.5L V6",
+                fuel: "Gasolina",
+                transmission: "Automática 6 velocidades",
+                power: "278 HP",
+                torque: "359 Nm",
+                drive: "4x4",
+                seating: "5 pasajeros",
+                consumption: "9.8 km/L (ciudad), 12.3 km/L (carretera)",
+                features: ["Suspensión TRD", "Bloqueo de diferencial trasero", "Skid plates", "Sistema de audio premium", "Asientos deportivos"],
+                colors: ["blanco", "rojo", "negro", "gris oscuro", "verde oscuro"],
+                image: "SRC/tacomapro.jpg",
+                description: "Diseñada para aventuras extremas con el respaldo TRD. La Tacoma TRD ofrece un rendimiento off-road excepcional con comodidades modernas."
+            },
+            {
+                id: 7,
+                name: "Toyota Tundra TRD Pro",
+                model: "Tundra",
+                year: 2026,
+                price: 450000000,
+                engine: "3.5L V6 Twin-Turbo",
+                fuel: "Gasolina",
+                transmission: "Automática 10 velocidades",
+                power: "389 HP",
+                torque: "649 Nm",
+                drive: "4x4",
+                seating: "6 pasajeros",
+                consumption: "8.5 km/L (ciudad), 10.8 km/L (carretera)",
+                features: ["Suspensión FOX", "Sistema de sonido JBL", "Cabina CrewMax", "Toma de fuerza 400W", "Asientos ventilados"],
+                colors: ["blanco", "negro", "gris oscuro", "azul oscuro"],
+                image: "https://images.unsplash.com/photo-1621135802920-133df287f89c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                description: "La máxima expresión de potencia y capacidad en una pickup. La Tundra TRD Pro redefine lo que significa ser una pickup premium de alto rendimiento."
+            },
+            {
+                id: 8,
+                name: "Sequoia",
+                model: "Tundra",
+                year: 2026,
+                price: 450000000,
+                engine: "3.5L V6 Twin-Turbo",
+                fuel: "Gasolina",
+                transmission: "Automática 10 velocidades",
+                power: "389 HP",
+                torque: "649 Nm",
+                drive: "4x4",
+                seating: "6 pasajeros",
+                consumption: "8.5 km/L (ciudad), 10.8 km/L (carretera)",
+                features: ["Suspensión FOX", "Sistema de sonido JBL", "Cabina CrewMax", "Toma de fuerza 400W", "Asientos ventilados"],
+                colors: ["blanco", "negro", "gris oscuro", "azul oscuro"],
+                image: "https://images.unsplash.com/photo-1621135802920-133df287f89c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                description: "La máxima expresión de potencia y capacidad en una pickup. La Tundra TRD Pro redefine lo que significa ser una pickup premium de alto rendimiento."
+            },
+            {
+                id: 8,
+                name: "Toyota Fortuner",
+                model: "Fortuner",
+                year: 2024,
+                price: 190000000,
+                engine: "2.8L 4 cilindros Turbo Diésel",
+                fuel: "Diésel",
+                transmission: "Automática 6 velocidades",
+                power: "204 HP",
+                torque: "500 Nm",
+                drive: "4x2 / 4x4",
+                seating: "7 pasajeros",
+                consumption: "10.8 km/L (ciudad), 13.5 km/L (carretera)",
+                features: ["Sistema de infoentretenimiento 8\"", "Tercera fila de asientos plegable", "Control de descenso en pendientes", "Cámara de visión 360°", "Sistema de sonido premium"],
+                colors: ["blanco", "blanco perlado", "negro", "gris", "gris oscuro"],
+                image: "https://images.unsplash.com/photo-1621135802920-133df287f89c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                description: "SUV robusta y elegante para la familia aventurera. La Fortuner combina estilo, espacio y capacidad off-road en un vehículo versátil."
+            },
+            {
+                id: 9,
+                name: "Toyota 4Runner",
+                model: "4Runner",
+                year: 2025,
+                price: 260000000,
+                engine: "4.0L V6",
+                fuel: "Gasolina",
+                transmission: "Automática 5 velocidades",
+                power: "270 HP",
+                torque: "377 Nm",
+                drive: "4x4",
+                seating: "7 pasajeros",
+                consumption: "9.2 km/L (ciudad), 11.8 km/L (carretera)",
+                features: ["Sistema Kinetic Dynamic Suspension", "Techo deslizante", "Sistema de audio premium", "Asientos de cuero", "Sistema de navegación"],
+                colors: ["blanco", "rojo", "negro", "gris oscuro", "azul oscuro"],
+                image: "https://images.unsplash.com/photo-1621135802920-133df287f89c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                description: "Capacidad off-road legendaria con comodidades modernas. El 4Runner mantiene su esencia aventurera mientras incorpora tecnología actual."
+            },
+            {
+                id: 10,
+                name: "Toyota 4Runner",
+                model: "4Runner",
+                year: 2025,
+                price: 260000000,
+                engine: "4.0L V6",
+                fuel: "Gasolina",
+                transmission: "Automática 5 velocidades",
+                power: "270 HP",
+                torque: "377 Nm",
+                drive: "4x4",
+                seating: "7 pasajeros",
+                consumption: "9.2 km/L (ciudad), 11.8 km/L (carretera)",
+                features: ["Sistema Kinetic Dynamic Suspension", "Techo deslizante", "Sistema de audio premium", "Asientos de cuero", "Sistema de navegación"],
+                colors: ["blanco", "rojo", "negro", "gris oscuro", "azul oscuro"],
+                image: "https://images.unsplash.com/photo-1621135802920-133df287f89c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                description: "Capacidad off-road legendaria con comodidades modernas. El 4Runner mantiene su esencia aventurera mientras incorpora tecnología actual."
+            },
+            {
+                id: 11,
+                name: "Toyota LC300",
+                model: "Land Cruiser",
+                year: 2026,
+                price: 480000000,
+                engine: "3.5L V6 Twin-Turbo / 3.3L V6 Turbo Diésel",
+                fuel: "Gasolina / Diésel",
+                transmission: "Automática 10 velocidades",
+                power: "409 HP (Gasolina) / 309 HP (Diésel)",
+                torque: "650 Nm (Gasolina) / 700 Nm (Diésel)",
+                drive: "4x4",
+                seating: "7 pasajeros",
+                consumption: "9.5 km/L (ciudad), 12.1 km/L (carretera)",
+                features: ["Sistema de suspensión adaptativa", "Pantalla táctil 12.3\"", "Sistema de sonido JBL", "Asientos con masaje", "Head-up display"],
+                colors: ["blanco", "blanco perlado", "negro", "gris", "gris oscuro", "azul oscuro", "verde oscuro"],
+                image: "https://images.unsplash.com/photo-1621135802920-133df287f89c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                description: "La evolución definitiva del legendario Land Cruiser. El LC300 combina lujo extremo con capacidad off-road incomparable."
+            }
+        ];
+
+        // Datos de testimonios
+        const testimonials = [
+            {
+                id: 1,
+                name: "Carlos Rodríguez",
+                vehicle: "Toyota Hilux 2023",
+                rating: 5,
+                text: "Mi Hilux ha sido increíblemente confiable. La uso para mi negocio de construcción y nunca me ha fallado, incluso en los terrenos más difíciles.",
+                date: "15 Marzo, 2024"
+            },
+            {
+                id: 2,
+                name: "María González",
+                vehicle: "Toyota Fortuner 2022",
+                rating: 4,
+                text: "Perfecta para nuestra familia. Espaciosa, segura y con un consumo de combustible muy razonable para su tamaño. Los niños aman los viajes en la Fortuner.",
+                date: "2 Febrero, 2024"
+            },
+            {
+                id: 3,
+                name: "Javier López",
+                vehicle: "Toyota Land Cruiser 2021",
+                rating: 5,
+                text: "Después de 3 años y 80,000 km, mi Land Cruiser sigue funcionando como el primer día. La inversión vale cada peso por la calidad y durabilidad.",
+                date: "28 Enero, 2024"
+            },
+            {
+                id: 4,
+                name: "Ana Martínez",
+                vehicle: "Toyota Tacoma 2024",
+                rating: 5,
+                text: "La Tacoma TRD superó todas mis expectativas. Potente, cómoda y con una tecnología impresionante. Ideal para mis aventuras de fin de semana.",
+                date: "10 Diciembre, 2023"
+            }
+        ];
+
+        // Datos de FAQ
+        const faqs = [
+            {
+                question: "¿Qué modelos Toyota tienen mejor valor de reventa en Colombia?",
+                answer: "Los modelos Toyota con mejor valor de reventa en Colombia son la Hilux, Land Cruiser y Fortuner. Estos vehículos mantienen hasta el 70-80% de su valor después de 3 años debido a su durabilidad, confiabilidad y alta demanda en el mercado."
+            },
+            {
+                question: "¿Cuál es el intervalo de mantenimiento recomendado para los vehículos Toyota?",
+                answer: "Toyota recomienda realizar mantenimiento cada 10,000 km o 6 meses, lo que ocurra primero. Sin embargo, para condiciones de uso severo (terrenos difíciles, climas extremos, etc.), se sugiere acortar este intervalo a 5,000 km o 3 meses."
+            },
+            {
+                question: "¿Los vehículos Toyota incluyen garantía?",
+                answer: "Sí, todos los vehículos Toyota nuevos incluyen garantía de 3 años o 100,000 km, lo que ocurra primero. Además, ofrecemos garantía extendida opcional que puede ampliar la cobertura hasta 5 años o 150,000 km."
+            },
+            {
+                question: "¿Qué opciones de financiamiento ofrece Toyota Colombia?",
+                answer: "Toyota Colombia ofrece diversas opciones de financiamiento a través de alianzas con entidades bancarias, incluyendo créditos directos, leasing operativo y plan de ahorro programado. Los plazos van desde 12 hasta 60 meses con tasas competitivas."
+            },
+            {
+                question: "¿Dónde puedo encontrar repuestos originales Toyota?",
+                answer: "Los repuestos originales Toyota están disponibles exclusivamente en los concesionarios autorizados a nivel nacional. Contamos con más de 30 puntos de venta y servicio en Colombia, garantizando autenticidad y calidad en cada repuesto."
+            }
+        ];
+
+        // Datos del blog
+        const blogPosts = [
+            {
+                id: 1,
+                title: "Nueva Toyota Hilux 2026: Lo que sabemos hasta ahora",
+                excerpt: "Descubre las mejoras y novedades que traerá la próxima generación de la pickup más vendida de Colombia.",
+                date: "15 Mayo, 2024",
+                image: "https://images.unsplash.com/photo-1632858402115-c52238e1fa3c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                category: "Novedades"
+            },
+            {
+                id: 2,
+                title: "Guía completa de mantenimiento para tu Toyota",
+                excerpt: "Aprende cómo mantener tu Toyota en óptimas condiciones y alargar su vida útil con estos consejos expertos.",
+                date: "3 Mayo, 2024",
+                image: "https://images.unsplash.com/photo-1621135802920-133df287f89c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                category: "Mantenimiento"
+            },
+            {
+                id: 3,
+                title: "Toyota anuncia su estrategia de electrificación para Colombia",
+                excerpt: "La marca japonesa revela sus planes para introducir vehículos híbridos y eléctricos en el mercado colombiano.",
+                date: "28 Abril, 2024",
+                image: "https://images.unsplash.com/photo-1621135802920-133df287f89c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+                category: "Sostenibilidad"
+            }
+        ];
+
+        // Función para formatear precios en pesos colombianos
+        function formatPrice(price) {
+            return new Intl.NumberFormat('es-CO', {
+                style: 'currency',
+                currency: 'COP',
+                minimumFractionDigits: 0
+            }).format(price);
+        }
+
+        // Función para mostrar los vehículos en la cuadrícula
+        function displayVehicles(vehiclesToShow) {
+            const grid = document.getElementById('vehicles-container');
+            grid.innerHTML = '';
+
+            vehiclesToShow.forEach((vehicle, index) => {
+                const card = document.createElement('div');
+                card.className = 'vehicle-card';
+                card.style.animationDelay = `${index * 0.1}s`;
+
+                // Mapeo de colores a códigos hexadecimales
+                const colorMap = {
+                    "rojo": "#e60000",
+                    "blanco": "#ffffff",
+                    "blanco perlado": "#f0f0f0",
+                    "negro": "#000000",
+                    "gris": "#808080",
+                    "gris oscuro": "#404040",
+                    "azul oscuro": "#000080",
+                    "verde oscuro": "#006400"
+                };
+
+                const colorOptions = vehicle.colors.map(color => 
+                    `<div class="color-option" style="background-color: ${colorMap[color]};" title="${color}"></div>`
+                ).join('');
+
+                card.innerHTML = `
+                    <div class="vehicle-image">
+                        <img src="${vehicle.image}" alt="${vehicle.name}">
+                        <div class="vehicle-badge">${vehicle.year}</div>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>${vehicle.name}</h3>
+                        <div class="vehicle-model">${vehicle.model} • ${vehicle.fuel}</div>
+                        <div class="vehicle-price">${formatPrice(vehicle.price)}</div>
+                        <ul class="vehicle-specs">
+                            <li><span>Motor:</span> <span>${vehicle.engine}</span></li>
+                            <li><span>Potencia:</span> <span>${vehicle.power}</span></li>
+                            <li><span>Transmisión:</span> <span>${vehicle.transmission}</span></li>
+                        </ul>
+                        <div class="color-options">
+                            ${colorOptions}
+                        </div>
+                        <button class="btn view-details" data-id="${vehicle.id}">Ver Detalles</button>
+                    </div>
+                `;
+
+                grid.appendChild(card);
+            });
+
+            // Agregar event listeners a los botones de detalles
+            document.querySelectorAll('.view-details').forEach(button => {
+                button.addEventListener('click', function() {
+                    const vehicleId = parseInt(this.getAttribute('data-id'));
+                    const vehicle = vehicles.find(v => v.id === vehicleId);
+                    showVehicleDetails(vehicle);
+                });
+            });
+        }
+
+        // Función para mostrar los detalles del vehículo en el modal
+        function showVehicleDetails(vehicle) {
+            document.getElementById('modal-title').textContent = vehicle.name;
+            document.getElementById('modal-price').textContent = formatPrice(vehicle.price);
+            document.getElementById('modal-img').src = vehicle.image;
+            document.getElementById('modal-img').alt = vehicle.name;
+
+            const specsContainer = document.getElementById('modal-specs');
+            specsContainer.innerHTML = `
+                <div class="spec-group">
+                    <h3>Especificaciones Técnicas</h3>
+                    <ul>
+                        <li><strong>Modelo:</strong> ${vehicle.year}</li>
+                        <li><strong>Motor:</strong> ${vehicle.engine}</li>
+                        <li><strong>Combustible:</strong> ${vehicle.fuel}</li>
+                        <li><strong>Transmisión:</strong> ${vehicle.transmission}</li>
+                        <li><strong>Potencia:</strong> ${vehicle.power}</li>
+                        <li><strong>Torque:</strong> ${vehicle.torque}</li>
+                        <li><strong>Tracción:</strong> ${vehicle.drive}</li>
+                        <li><strong>Capacidad:</strong> ${vehicle.seating}</li>
+                        <li><strong>Consumo:</strong> ${vehicle.consumption}</li>
+                    </ul>
+                </div>
+                <div class="spec-group">
+                    <h3>Características Principales</h3>
+                    <ul>
+                        ${vehicle.features.map(feature => `<li>${feature}</li>`).join('')}
+                    </ul>
+                </div>
+                <div class="spec-group">
+                    <h3>Colores Disponibles</h3>
+                    <ul>
+                        ${vehicle.colors.map(color => `<li>${color}</li>`).join('')}
+                    </ul>
+                </div>
+                <div class="spec-group">
+                    <h3>Descripción</h3>
+                    <p>${vehicle.description}</p>
+                </div>
+            `;
+
+            // Configurar el botón de contacto
+            document.getElementById('contact-btn').href = `#contacto`;
+
+            // Mostrar el modal
+            document.getElementById('vehicle-modal').style.display = 'flex';
+        }
+
+        // Función para mostrar testimonios
+        function displayTestimonials() {
+            const container = document.getElementById('testimonials-container');
+            container.innerHTML = '';
+
+            testimonials.forEach(testimonial => {
+                const card = document.createElement('div');
+                card.className = 'testimonial-card';
+
+                // Crear estrellas de calificación
+                let stars = '';
+                for (let i = 0; i < 5; i++) {
+                    if (i < testimonial.rating) {
+                        stars += '<i class="fas fa-star"></i>';
+                    } else {
+                        stars += '<i class="far fa-star"></i>';
+                    }
+                }
+
+                card.innerHTML = `
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div>
+                            <h3>${testimonial.name}</h3>
+                            <p>${testimonial.vehicle}</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        ${stars}
+                    </div>
+                    <p>${testimonial.text}</p>
+                    <div class="testimonial-date">${testimonial.date}</div>
+                `;
+
+                container.appendChild(card);
+            });
+        }
+
+        // Función para mostrar FAQ
+        function displayFaqs() {
+            const container = document.getElementById('faq-container');
+            container.innerHTML = '';
+
+            faqs.forEach((faq, index) => {
+                const item = document.createElement('div');
+                item.className = 'faq-item';
+                item.innerHTML = `
+                    <div class="faq-question">
+                        <span>${faq.question}</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>${faq.answer}</p>
+                    </div>
+                `;
+
+                // Agregar evento para expandir/contraer
+                const question = item.querySelector('.faq-question');
+                question.addEventListener('click', () => {
+                    item.classList.toggle('active');
+                });
+
+                container.appendChild(item);
+            });
+        }
+
+        // Función para mostrar entradas del blog
+        function displayBlogPosts() {
+            const container = document.getElementById('blog-container');
+            container.innerHTML = '';
+
+            blogPosts.forEach(post => {
+                const card = document.createElement('div');
+                card.className = 'blog-card';
+                card.innerHTML = `
+                    <div class="blog-image">
+                        <img src="${post.image}" alt="${post.title}">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-date">${post.date} | ${post.category}</div>
+                        <h3>${post.title}</h3>
+                        <p>${post.excerpt}</p>
+                        <a href="#" class="btn btn-outline">Leer más</a>
+                    </div>
+                `;
+
+                container.appendChild(card);
+            });
+        }
+
+        // Función para poblar los selectores de comparación
+        function populateComparisonSelects() {
+            const select1 = document.getElementById('compare-select-1');
+            const select2 = document.getElementById('compare-select-2');
+            const select3 = document.getElementById('compare-select-3');
+            const contactSelect = document.getElementById('vehicle-interest');
+
+            // Limpiar opciones existentes
+            select1.innerHTML = '<option value="">Selecciona un modelo</option>';
+            select2.innerHTML = '<option value="">Selecciona un modelo</option>';
+            select3.innerHTML = '<option value="">Selecciona un modelo</option>';
+            contactSelect.innerHTML = '<option value="">Selecciona un modelo</option>';
+
+            // Agregar opciones para cada vehículo
+            vehicles.forEach(vehicle => {
+                const option = `<option value="${vehicle.id}">${vehicle.name} (${vehicle.year})</option>`;
+                select1.innerHTML += option;
+                select2.innerHTML += option;
+                select3.innerHTML += option;
+                contactSelect.innerHTML += option;
+            });
+        }
+
+        // Función para comparar vehículos
+        function compareVehicles() {
+            const select1 = document.getElementById('compare-select-1');
+            const select2 = document.getElementById('compare-select-2');
+            const select3 = document.getElementById('compare-select-3');
+            
+            const selectedIds = [
+                select1.value ? parseInt(select1.value) : null,
+                select2.value ? parseInt(select2.value) : null,
+                select3.value ? parseInt(select3.value) : null
+            ].filter(id => id !== null);
+
+            if (selectedIds.length < 2) {
+                alert('Por favor selecciona al menos 2 modelos para comparar.');
+                return;
+            }
+
+            const selectedVehicles = selectedIds.map(id => vehicles.find(v => v.id === id));
+
+            // Generar tabla de comparación
+            const tableContainer = document.getElementById('comparison-table');
+            let tableHTML = `
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Especificación</th>
+                            ${selectedVehicles.map(v => `<th>${v.name}</th>`).join('')}
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+
+            // Añadir filas para cada especificación
+            const specs = [
+                { name: 'Año', key: 'year' },
+                { name: 'Precio', key: 'price', format: formatPrice },
+                { name: 'Motor', key: 'engine' },
+                { name: 'Combustible', key: 'fuel' },
+                { name: 'Transmisión', key: 'transmission' },
+                { name: 'Potencia', key: 'power' },
+                { name: 'Torque', key: 'torque' },
+                { name: 'Tracción', key: 'drive' },
+                { name: 'Capacidad', key: 'seating' },
+                { name: 'Consumo', key: 'consumption' }
+            ];
+
+            specs.forEach(spec => {
+                tableHTML += `
+                    <tr>
+                        <td><strong>${spec.name}</strong></td>
+                        ${selectedVehicles.map(v => {
+                            let value = v[spec.key];
+                            if (spec.format) value = spec.format(value);
+                            return `<td>${value}</td>`;
+                        }).join('')}
+                    </tr>
+                `;
+            });
+
+            tableHTML += `
+                    </tbody>
+                </table>
+            `;
+
+            tableContainer.innerHTML = tableHTML;
+        }
+
+        // Función para filtrar vehículos
+        function filterVehicles() {
+            const modelFilter = document.getElementById('model-filter').value;
+            const yearFilter = document.getElementById('year-filter').value;
+            const priceFilter = document.getElementById('price-filter').value;
+            const fuelFilter = document.getElementById('fuel-filter').value;
+
+            let filteredVehicles = vehicles;
+
+            // Filtrar por modelo
+            if (modelFilter !== 'todos') {
+                filteredVehicles = filteredVehicles.filter(vehicle => 
+                    vehicle.model.toLowerCase().includes(modelFilter.toLowerCase())
+                );
+            }
+
+            // Filtrar por año
+            if (yearFilter !== 'todos') {
+                const [startYear, endYear] = yearFilter.split('-').map(Number);
+                filteredVehicles = filteredVehicles.filter(vehicle => 
+                    vehicle.year >= startYear && vehicle.year <= endYear
+                );
+            }
+
+            // Filtrar por precio
+            if (priceFilter !== 'todos') {
+                if (priceFilter.includes('+')) {
+                    const minPrice = parseInt(priceFilter.replace('+', ''));
+                    filteredVehicles = filteredVehicles.filter(vehicle => vehicle.price >= minPrice);
+                } else {
+                    const [minPrice, maxPrice] = priceFilter.split('-').map(Number);
+                    filteredVehicles = filteredVehicles.filter(vehicle => 
+                        vehicle.price >= minPrice && vehicle.price <= maxPrice
+                    );
+                }
+            }
+
+            // Filtrar por combustible
+            if (fuelFilter !== 'todos') {
+                filteredVehicles = filteredVehicles.filter(vehicle => 
+                    vehicle.fuel.toLowerCase().includes(fuelFilter.toLowerCase())
+                );
+            }
+
+            displayVehicles(filteredVehicles);
+        }
+
+        // Inicializar la página
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mostrar todos los vehículos al cargar la página
+            displayVehicles(vehicles);
+            displayTestimonials();
+            displayFaqs();
+            displayBlogPosts();
+            populateComparisonSelects();
+
+            // Agregar event listeners a los filtros
+            document.getElementById('model-filter').addEventListener('change', filterVehicles);
+            document.getElementById('year-filter').addEventListener('change', filterVehicles);
+            document.getElementById('price-filter').addEventListener('change', filterVehicles);
+            document.getElementById('fuel-filter').addEventListener('change', filterVehicles);
+
+            // Botón de comparación
+            document.getElementById('compare-btn').addEventListener('click', compareVehicles);
+
+            // Cerrar modal al hacer clic en la X
+            document.querySelector('.close-modal').addEventListener('click', function() {
+                document.getElementById('vehicle-modal').style.display = 'none';
+            });
+
+            // Cerrar modal al hacer clic fuera del contenido
+            document.getElementById('vehicle-modal').addEventListener('click', function(e) {
+                if (e.target === this) {
+                    this.style.display = 'none';
+                }
+            });
+
+            // Menú móvil
+            document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+                document.getElementById('main-nav').classList.toggle('active');
+            });
+
+            // Smooth scroll para enlaces de navegación
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        // Cerrar menú móvil si está abierto
+                        document.getElementById('main-nav').classList.remove('active');
+                        
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Formulario de contacto
+            document.getElementById('contact-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('¡Gracias por tu mensaje! Nos pondremos en contacto contigo pronto.');
+                this.reset();
+            });
+
+            // Animación de elementos al hacer scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationPlayState = 'running';
+                    }
+                });
+            }, observerOptions);
+
+            // Observar elementos con animación
+            document.querySelectorAll('.vehicle-card, .testimonial-card, .blog-card').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
